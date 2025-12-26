@@ -60,7 +60,7 @@ A powerful and interactive movie recommendation system that visualizes movie sim
 **Important:** The dataset and trained models are too large to be included in this repository.
 
 1.  **Download the Dataset from Kaggle**:
-    [Link to Kaggle Dataset](https://www.kaggle.com/) *(Coming Soon)*
+    [Link to Kaggle Dataset](https://www.kaggle.com/datasets/ayberkural/movielens-movie-csv-and-rating-csv) *(Coming Soon)*
     
     *   Place `movie.csv` and `rating.csv` in the `data/` directory.
 
